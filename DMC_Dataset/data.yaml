@@ -1,0 +1,7 @@
+train: /Users/manojkumar/Documents/DMC_Dataset/images/train
+val:   /Users/manojkumar/Documents/DMC_Dataset/images/val
+
+nc: 2
+names:
+  0: bin
+  1: garbage
